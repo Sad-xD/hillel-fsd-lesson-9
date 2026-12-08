@@ -27,6 +27,11 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25vh;
+}
+
 body{
     margin: 0;
     font-family: var(--main-font-family);
@@ -67,7 +72,13 @@ body{
     color: var(--add-bg-color);
     font-weight: 600;
 }
-.header__item:hover, .header__item:focus{
+.header__link{
+    color: inherit;
+    text-decoration: inherit;
+}
+
+.header__link:hover,
+.header__link:focus {
     cursor: pointer;
     text-decoration: underline;
 }
